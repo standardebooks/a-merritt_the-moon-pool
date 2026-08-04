@@ -43,7 +43,7 @@
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2009117434</meta>
 		<meta property="schema:genre">Science Fiction</meta>
-		<dc:abstract>A group of adventurers search for their friends, who were lost while exploring the otherworldly secrets of a monument discovered on a chain of island ruins.</dc:abstract>
+		<meta property="schema:abstract">A group of adventurers search for their friends, who were lost while exploring the otherworldly secrets of a monument discovered on a chain of island ruins.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;i&gt;The Moon Pool&lt;/i&gt;, in novel form, is a combination and fix-up of two previously published short stories: “The Moon Pool,” and “Conquest of the Moon Pool.” Initially serialized in &lt;i&gt;All-Story Weekly&lt;/i&gt;, &lt;a href="https://standardebooks.org/ebooks/a-merritt"&gt;Merritt&lt;/a&gt; made the interesting choice of framing the novel as a sort of scientific retelling, going so far as to include footnotes from fictional scientists, to give this completely fantastic work an air of authenticity.&lt;/p&gt;
 			&lt;p&gt;In it we find the adventuresome botanist William T. Goodwin embarking on a quest to help his friend Throckmortin, whose wife and friends have fallen victim to a mysterious temple ruin on a remote South Pacific island. A series of coincidences provides Goodwin with a colorful cast of accompanying adventurers, and they soon find themselves in a mysterious futuristic underworld.&lt;/p&gt;
